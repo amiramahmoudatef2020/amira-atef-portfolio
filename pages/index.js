@@ -1,38 +1,70 @@
 import Link from 'next/link';
+import { motion } from 'framer-motion';
 
 export default function Home() {
   return (
-    <main className="max-w-4xl mx-auto p-8 bg-gradient-to-r from-indigo-50 via-white to-indigo-50 rounded-lg shadow-lg mt-10">
-      <h1 className="text-5xl font-extrabold mb-6 text-gray-900 drop-shadow-md">
+    <main className="max-w-5xl mx-auto p-10 mt-16 bg-white/80 backdrop-blur-xl rounded-3xl shadow-lg border border-gray-100">
+      <motion.h1
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+        className="text-5xl font-extrabold mb-4 text-gray-900 tracking-tight"
+      >
         Amira Mahmoud Atef
-      </h1>
-      <p className="text-xl font-semibold mb-8 text-gray-700">
-        Senior Frontend Engineer (Web & Mobile) based in Cairo, Egypt.
-      </p>
-      <p className="mb-10 text-gray-600 leading-relaxed text-lg">
-        Skilled in React, Next.js, Tailwind CSS, Microfrontends, Node.js, and
-        more. Experienced leading teams and building scalable web & mobile apps.
-      </p>
-      <nav className="flex space-x-8">
+      </motion.h1>
+
+      <motion.h2
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.3, duration: 0.6 }}
+        className="text-2xl font-semibold mb-6 text-indigo-700"
+      >
+        Staff Engineer | Frontend & Mobile Architect
+      </motion.h2>
+
+      <motion.p
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.5, duration: 0.8 }}
+        className="text-lg text-gray-600 leading-relaxed mb-8"
+      >
+        I design and build scalable, high-performance web and mobile systems for{' '}
+        <span className="font-semibold text-gray-900">
+          SaaS, fintech, and enterprise
+        </span>{' '}
+        clients. Specialized in{' '}
+        <span className="font-semibold text-gray-900">
+          React, Next.js, React Native, TypeScript, Node.js, and Cloud
+          Architecture
+        </span>{' '}
+        (AWS Amplify, CI/CD, Stripe API).
+      </motion.p>
+
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.8 }}
+        className="flex flex-wrap gap-4"
+      >
         <Link
           href="/projects"
-          className="text-indigo-600 font-semibold hover:text-indigo-800 transition duration-300"
+          className="px-6 py-3 rounded-md bg-indigo-600 text-white font-semibold shadow hover:bg-indigo-700 transition duration-300"
         >
-          Projects
+          View Projects
         </Link>
         <Link
           href="/about"
-          className="text-indigo-600 font-semibold hover:text-indigo-800 transition duration-300"
+          className="px-6 py-3 rounded-md border border-indigo-600 text-indigo-600 font-semibold hover:bg-indigo-50 transition duration-300"
         >
-          About
+          About Me
         </Link>
         <Link
           href="/contact"
-          className="text-indigo-600 font-semibold hover:text-indigo-800 transition duration-300"
+          className="px-6 py-3 rounded-md border border-gray-300 text-gray-700 font-semibold hover:bg-gray-100 transition duration-300"
         >
           Contact
         </Link>
-      </nav>
+      </motion.div>
     </main>
   );
 }

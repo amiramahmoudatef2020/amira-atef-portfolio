@@ -4,4 +4,9 @@
 
 body {
   font-family: 'Inter', sans-serif;
+  background: linear-gradient(to bottom right, #f9fafb, #ffffff);
+  color: #111827;
+}
+a:hover {
+  text-shadow: 0 0 6px rgba(79, 70, 229, 0.3);
 }
