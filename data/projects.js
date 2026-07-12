@@ -3,6 +3,13 @@ export const projectGroups = [
     title: "Featured",
     items: [
       {
+        name: "Mobili Lusso — Luxury Furniture",
+        description:
+          "End-to-end redesign of a premium Italian furniture brand — migrated from a static UX prototype into a production Next.js 15 app. Six routes, global search with live suggestions, scroll-driven animations, collection filters, and a bespoke enquiry flow. Built with React 19, TypeScript, and Tailwind CSS v4.",
+        link: "https://mobili-lusso.vercel.app",
+        platforms: "Live · Web",
+      },
+      {
         name: "Mazeed — SME Finance & Billing",
         description:
           "Financial SaaS for SMEs automating accounting, tax compliance and subscription billing. Next.js 15, React 19, Stripe, AWS Amplify — AR/EN with AED/SAR billing.",
