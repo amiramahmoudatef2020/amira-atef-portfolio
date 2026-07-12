@@ -2,7 +2,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { projectGroups } from "../data/projects";
 import Reveal from "./Reveal";
 
-function ProjectCard({ name, description, link, platforms }) {
+function ProjectCard({ name, description, link, platforms, highlight, badge }) {
   const reduceMotion = useReducedMotion();
 
   return (
@@ -10,7 +10,11 @@ function ProjectCard({ name, description, link, platforms }) {
       href={link}
       target="_blank"
       rel="noopener noreferrer"
-      className="relative z-0 flex flex-col gap-2.5 border border-divider/25 bg-surface/70 p-5 text-ink no-underline transition-shadow duration-200"
+      className={`relative z-0 flex flex-col gap-2.5 border bg-surface/70 p-5 text-ink no-underline transition-shadow duration-200 ${
+        highlight
+          ? "border-accent/50 ring-1 ring-accent/15"
+          : "border-divider/25"
+      }`}
       whileHover={
         reduceMotion
           ? undefined
@@ -18,8 +22,15 @@ function ProjectCard({ name, description, link, platforms }) {
       }
       transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
     >
-      <div className="text-[10px] uppercase tracking-[0.1em] text-accent">
-        {platforms || "Live"}
+      <div className="flex flex-wrap items-center gap-2">
+        {badge ? (
+          <span className="rounded-sm bg-accent px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-white">
+            {badge}
+          </span>
+        ) : null}
+        <div className="text-[10px] uppercase tracking-[0.1em] text-accent">
+          {platforms || "Live"}
+        </div>
       </div>
       <div className="font-archivo text-[17px] font-extrabold leading-snug">
         {name}

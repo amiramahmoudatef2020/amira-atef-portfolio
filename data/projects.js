@@ -3,6 +3,15 @@ export const projectGroups = [
     title: "Featured",
     items: [
       {
+        highlight: true,
+        badge: "Signature Work",
+        name: "Velvet Chrome — Mercedes-Benz Digital Experience",
+        description:
+          "A cinematic frontend rebuild of mercedes-benz.com — transparent hero header, scroll-synced teaser tiles, and Brandhub motion pulled from live CSS/JS assets. Next.js 16, React 19, GSAP, Lenis, and extracted OneWeb design tokens. Fan-made portfolio showcase of luxury UI engineering.",
+        link: "https://mercedes-benz-experience.vercel.app",
+        platforms: "Live · Web",
+      },
+      {
         name: "Mobili Lusso — Luxury Furniture",
         description:
           "End-to-end redesign of a premium Italian furniture brand — migrated from a static UX prototype into a production Next.js 15 app. Six routes, global search with live suggestions, scroll-driven animations, collection filters, and a bespoke enquiry flow. Built with React 19, TypeScript, and Tailwind CSS v4.",
