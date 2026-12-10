@@ -240,7 +240,7 @@ export default function CaseStudies() {
       </div>
 
       <h3 className="mt-16 font-display text-[26px] font-bold">More projects</h3>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {moreWork.map((w) => {
           const inner = (
             <>

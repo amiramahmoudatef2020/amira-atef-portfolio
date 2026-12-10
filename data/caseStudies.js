@@ -267,14 +267,6 @@ export const caseStudies = [
 // Smaller pieces that are real work but don't need a full case study.
 export const moreWork = [
   {
-    name: "Velvet Chrome",
-    kicker: "Independent concept project",
-    description:
-      "A cinematic luxury-automotive web concept: transparent hero header, scroll-synced teaser tiles and motion design. Unofficial concept, not affiliated with or endorsed by Mercedes-Benz.",
-    tags: ["Next.js 16", "React 19", "GSAP", "Lenis"],
-    link: "https://velvet-chrome-concept.vercel.app",
-  },
-  {
     name: "Multi-Branch Charity Hub",
     kicker: "Freelance · Arabic RTL CMS",
     description: "A charity CMS with multi-branch services, news, success stories and impact statistics.",
