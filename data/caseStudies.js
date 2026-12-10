@@ -272,7 +272,7 @@ export const moreWork = [
     description:
       "A cinematic luxury-automotive web concept: transparent hero header, scroll-synced teaser tiles and motion design. Unofficial concept, not affiliated with or endorsed by Mercedes-Benz.",
     tags: ["Next.js 16", "React 19", "GSAP", "Lenis"],
-    link: "https://mercedes-benz-experience.vercel.app",
+    link: "https://velvet-chrome-concept.vercel.app",
   },
   {
     name: "Multi-Branch Charity Hub",
