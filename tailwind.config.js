@@ -1,5 +1,8 @@
 /** @type {import('tailwindcss').Config} */
+const v = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+
 module.exports = {
+  darkMode: "class",
   content: [
     "./pages/**/*.{js,jsx,ts,tsx}",
     "./components/**/*.{js,jsx,ts,tsx}",
@@ -7,30 +10,24 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        bg: "#f3f2f2",
-        surface: "#eae9e9",
-        ink: "#201e1d",
+        bg: v("bg"),
+        surface: v("surface"),
+        ink: v("ink"),
+        muted: v("muted"),
+        line: v("line"),
         accent: {
-          DEFAULT: "#ec3013",
-          100: "#fff2ef",
-          700: "#ae1800",
-          800: "#7c1405",
+          DEFAULT: v("accent"),
+          ink: v("accent-ink"),
         },
-        divider: "rgba(32,30,29,0.4)",
-        neutral: {
-          100: "#f8f4f4",
-          400: "#bab6b6",
-          800: "#444141",
-        },
+        signal: v("signal"),
       },
       fontFamily: {
-        archivo: ['"Archivo"', "system-ui", "sans-serif"],
-      },
-      boxShadow: {
-        md: "0 3px 10px rgba(45,43,43,0.16)",
+        display: ['"Bricolage Grotesque"', "system-ui", "sans-serif"],
+        sans: ['"Inter"', "system-ui", "sans-serif"],
+        mono: ['"JetBrains Mono"', "ui-monospace", "monospace"],
       },
       maxWidth: {
-        wrap: "1120px",
+        wrap: "1180px",
       },
     },
   },

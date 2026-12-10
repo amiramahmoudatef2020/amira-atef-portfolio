@@ -1,41 +1,57 @@
-import { skillCategories } from "../data/skills";
+import { motion, useReducedMotion } from "framer-motion";
+import { layers, leadership } from "../data/skills";
 import Reveal from "./Reveal";
+import SectionHead from "./SectionHead";
 
 export default function Skills() {
-  return (
-    <Reveal id="skills" className="mx-auto max-w-wrap px-8 py-12">
-      <h6 className="mb-2 text-[13px] font-extrabold uppercase tracking-[0.08em] text-accent-700">
-        Core Skills
-      </h6>
-      <p className="mb-7 max-w-[640px] text-sm opacity-60">
-        Frontend, mobile, architecture, and delivery — grouped by what I work
-        with day to day.
-      </p>
+  const reduce = useReducedMotion();
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {skillCategories.map((cat) => (
-          <article
-            key={cat.title}
-            className="flex flex-col gap-3 border border-divider/25 bg-surface/70 p-5 transition-shadow duration-200 hover:shadow-md"
+  return (
+    <Reveal id="stack" className="mx-auto max-w-wrap px-5 py-24 sm:px-8">
+      <SectionHead index="04" eyebrow="Stack" title="The stack, layer by layer.">
+        Read it top to bottom: what users touch first, down to what keeps it shipped and fast.
+      </SectionHead>
+
+      <div className="space-y-2.5">
+        {layers.map((l, i) => (
+          <motion.div
+            key={l.code}
+            initial={reduce ? false : { opacity: 0, x: -24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.5, delay: reduce ? 0 : i * 0.06 }}
+            className="group grid gap-4 rounded-2xl border border-line/10 bg-surface p-5 transition duration-300 hover:border-accent/40 md:grid-cols-[220px_1fr] md:items-center md:p-6"
+            style={{ marginLeft: reduce ? 0 : undefined }}
           >
-            <div className="flex items-center gap-3">
-              <span className="h-[3px] w-8 shrink-0 bg-accent" aria-hidden />
-              <h3 className="font-archivo text-[14px] font-bold uppercase tracking-[0.05em] text-ink">
-                {cat.title}
-              </h3>
+            <div className="flex items-baseline gap-3 md:block">
+              <span className="font-mono text-[11px] text-accent">{l.code}</span>
+              <h3 className="font-display text-[22px] font-bold md:mt-1">{l.title}</h3>
+              <p className="text-[13px] text-muted md:mt-1">{l.note}</p>
             </div>
             <div className="flex flex-wrap gap-1.5">
-              {cat.items.map((item) => (
+              {l.items.map((item) => (
                 <span
                   key={item}
-                  className="inline-flex items-center border border-divider/20 bg-bg px-2.5 py-1 text-[11px] tracking-[0.02em] text-neutral-800 transition-colors duration-150 hover:border-accent/30 hover:bg-accent-100 hover:text-accent-800"
+                  className="rounded-full border border-line/10 bg-bg px-3 py-1.5 text-[13px] text-ink transition group-hover:border-line/20"
                 >
                   {item}
                 </span>
               ))}
             </div>
-          </article>
+          </motion.div>
         ))}
+      </div>
+
+      <div className="mt-10 rounded-2xl bg-[#111318] p-7 text-[#f6f4ef] dark:border dark:border-white/10 md:p-9">
+        <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/55">Beyond the code</p>
+        <h3 className="mt-2 font-display text-[28px] font-bold">Leadership &amp; product</h3>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {leadership.map((s) => (
+            <span key={s} className="rounded-full bg-white/10 px-3 py-1.5 text-[13px] text-white/90">
+              {s}
+            </span>
+          ))}
+        </div>
       </div>
     </Reveal>
   );

@@ -1,37 +1,88 @@
-import { EMAIL } from "../data/site";
+import { useEffect, useState } from "react";
+import { RESUME, sections } from "../data/site";
+import { Download, Search } from "./Icons";
+import ThemeToggle from "./ThemeToggle";
 
-const links = [
-  { href: "#summary", label: "Summary" },
-  { href: "#skills", label: "Skills" },
-  { href: "#experience", label: "Experience" },
-  { href: "#projects", label: "Projects" },
-  { href: "#education", label: "Education" },
-];
+export default function Nav({ onOpenPalette }) {
+  const [activeId, setActiveId] = useState(null);
+  const [scrolled, setScrolled] = useState(false);
+  const [mac, setMac] = useState(true);
 
-export default function Nav() {
+  useEffect(() => {
+    setMac(/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent));
+    const onScroll = () => {
+      setScrolled(window.scrollY > 12);
+      if (window.scrollY < 300) setActiveId(null);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => e.isIntersecting && setActiveId(e.target.id));
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((s) => {
+      const el = document.getElementById(s.id);
+      if (el) observer.observe(el);
+    });
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      observer.disconnect();
+    };
+  }, []);
+
   return (
-    <nav className="sticky top-0 z-50 flex items-center gap-6 overflow-x-auto border-b-2 border-divider bg-bg px-8 py-3">
-      <a
-        href="#top"
-        className="mr-auto whitespace-nowrap font-archivo text-lg font-extrabold text-ink no-underline transition-colors duration-150 hover:text-accent"
-      >
-        Amira Atef
-      </a>
-      {links.map(({ href, label }) => (
-        <a
-          key={href}
-          href={href}
-          className="whitespace-nowrap text-sm text-ink no-underline transition-colors duration-150 hover:text-accent"
-        >
-          {label}
+    <nav
+      className={`sticky top-0 z-50 transition-colors duration-300 ${
+        scrolled ? "border-b border-line/10 bg-bg/80 backdrop-blur-md" : "border-b border-transparent"
+      }`}
+    >
+      <div className="mx-auto flex h-16 max-w-wrap items-center gap-6 px-5 sm:px-8">
+        <a href="#top" className="mr-auto flex items-center gap-2.5 no-underline" aria-label="Back to top">
+          <span className="grid h-9 w-9 place-items-center rounded-lg bg-ink font-display text-sm font-extrabold text-bg">
+            AA
+          </span>
+          <span className="hidden font-display text-[17px] font-bold text-ink sm:inline">Amira Atef</span>
         </a>
-      ))}
-      <a
-        href={`mailto:${EMAIL}`}
-        className="ml-2 inline-flex items-center justify-center gap-1.5 border border-transparent bg-accent px-4 py-2.5 font-archivo text-[13px] font-extrabold text-bg no-underline transition duration-150 hover:-translate-y-0.5 hover:bg-[#dd2b0f]"
-      >
-        Contact
-      </a>
+
+        <ul className="hidden items-center gap-1 lg:flex">
+          {sections.map((s) => (
+            <li key={s.id}>
+              <a
+                href={`#${s.id}`}
+                className={`rounded-full px-3 py-1.5 text-sm no-underline transition ${
+                  activeId === s.id ? "bg-ink text-bg" : "text-muted hover:text-ink"
+                }`}
+              >
+                {s.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <button
+          type="button"
+          onClick={onOpenPalette}
+          className="flex h-9 items-center gap-2 rounded-full border border-line/15 px-3 text-sm text-muted transition hover:border-accent hover:text-ink"
+          aria-label="Open command menu"
+        >
+          <Search width={15} height={15} />
+          <span className="lg:hidden">Menu</span>
+          <kbd className="hidden font-mono text-[11px] lg:inline">{mac ? "⌘K" : "Ctrl K"}</kbd>
+        </button>
+        <ThemeToggle />
+        <a
+          href={RESUME}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden h-9 items-center gap-2 rounded-full bg-accent px-4 text-sm font-semibold text-white no-underline transition hover:-translate-y-0.5 sm:flex"
+        >
+          <Download width={15} height={15} /> Résumé
+        </a>
+      </div>
     </nav>
   );
 }

@@ -5,7 +5,7 @@ export default function AboutRedirect() {
   const router = useRouter();
 
   useEffect(() => {
-    router.replace("/#summary");
+    router.replace("/#approach");
   }, [router]);
 
   return null;
