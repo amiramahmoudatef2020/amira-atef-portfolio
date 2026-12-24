@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import Approach from "../components/Approach";
 import CommandPalette from "../components/CommandPalette";
 import Experience from "../components/Experience";
+import FeaturedCase from "../components/FeaturedCase";
 import Footer from "../components/Footer";
 import Hero from "../components/Hero";
 import Nav from "../components/Nav";
@@ -41,6 +42,7 @@ export default function Home() {
       <Nav onOpenPalette={() => setPaletteOpen(true)} />
       <main>
         <Hero />
+        <FeaturedCase />
         <Approach />
         <CaseStudies />
         <Experience />

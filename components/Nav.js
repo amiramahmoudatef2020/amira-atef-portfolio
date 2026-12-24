@@ -45,7 +45,7 @@ export default function Nav({ onOpenPalette }) {
           <span className="grid h-9 w-9 place-items-center rounded-lg bg-ink font-display text-sm font-extrabold text-bg">
             AA
           </span>
-          <span className="hidden font-display text-[17px] font-bold text-ink sm:inline">Amira Atef</span>
+          <span className="hidden whitespace-nowrap font-display text-[17px] font-bold text-ink sm:inline">Amira Atef</span>
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">
@@ -53,7 +53,7 @@ export default function Nav({ onOpenPalette }) {
             <li key={s.id}>
               <a
                 href={`#${s.id}`}
-                className={`rounded-full px-3 py-1.5 text-sm no-underline transition ${
+                className={`whitespace-nowrap rounded-full px-2 py-1.5 text-sm no-underline transition xl:px-3 ${
                   activeId === s.id ? "bg-ink text-bg" : "text-muted hover:text-ink"
                 }`}
               >
@@ -71,7 +71,7 @@ export default function Nav({ onOpenPalette }) {
         >
           <Search width={15} height={15} />
           <span className="lg:hidden">Menu</span>
-          <kbd className="hidden font-mono text-[11px] lg:inline">{mac ? "⌘K" : "Ctrl K"}</kbd>
+          <kbd className="hidden whitespace-nowrap font-mono text-[11px] lg:inline">{mac ? "⌘K" : "Ctrl K"}</kbd>
         </button>
         <ThemeToggle />
         <a

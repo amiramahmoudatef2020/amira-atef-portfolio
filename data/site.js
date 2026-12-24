@@ -10,6 +10,7 @@ export const RESUME = "/Amira_Atef_Resume.pdf";
 export const SITE_URL = "https://amira-atef-portfolio.vercel.app";
 
 export const sections = [
+  { id: "featured", label: "Featured" },
   { id: "approach", label: "Approach" },
   { id: "work", label: "Case studies" },
   { id: "experience", label: "Timeline" },
