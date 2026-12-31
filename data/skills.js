@@ -50,6 +50,8 @@ export const leadership = [
   "Hiring Interviews",
   "Product Discovery",
   "MVP Scoping",
+  "Product Strategy",
+  "AI-Assisted Engineering",
   "Roadmaps & Backlog Prioritization",
   "Sprint Planning",
   "User Stories & Acceptance Criteria",

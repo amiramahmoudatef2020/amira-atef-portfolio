@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { EMAIL, GITHUB, LINKEDIN, LOCATION, RESUME } from "../data/site";
+import Link from "next/link";
+import { EMAIL, FOUNDER_ROLE, GITHUB, HEADLINE, LINKEDIN, LOCATION, RESUME } from "../data/site";
 import { ArrowUpRight, Download, GitHub, LinkedIn } from "./Icons";
 import SystemMap from "./SystemMap";
 
@@ -43,8 +44,8 @@ export default function Hero() {
           </Rise>
 
           <Rise delay={0.06}>
-            <p className="mb-3 font-mono text-[13px] uppercase tracking-[0.2em] text-accent">
-              Senior Full Stack Engineer
+            <p className="mb-3 text-[17px] font-semibold text-accent-ink">
+              {HEADLINE}
             </p>
           </Rise>
 
@@ -54,16 +55,22 @@ export default function Hero() {
               <br />
               Mahmoud Atef<span className="text-accent">.</span>
             </h1>
+            <p className="mt-6 border-l-2 border-accent pl-4 font-display text-[clamp(19px,2vw,23px)] font-bold leading-snug">
+              {FOUNDER_ROLE},{" "}
+              <Link href="/lamma" className="text-accent-ink underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
+                Lamma
+              </Link>
+            </p>
           </Rise>
 
           <Rise delay={0.2}>
             <p className="mt-7 max-w-[580px] text-[18px] leading-relaxed text-muted">
-              Senior Full Stack Engineer with Staff- and Lead-level frontend experience across{" "}
-              <span className="font-semibold text-ink">web and mobile</span>. I design architectures teams can
-              build on, lead the engineers who build them, and own products from discovery to production.
+              9+ years of hands-on engineering across <span className="font-semibold text-ink">web and mobile</span>, with
+              Staff- and Lead-level technical leadership. I design architectures teams can build on, lead the engineers who
+              build them, and take products from problem discovery and strategy to a deployed, tested release.
             </p>
             <ul className="mt-6 flex max-w-[600px] flex-wrap gap-1.5" aria-label="Focus areas">
-              {["Full Stack", "Staff / Lead Frontend", "React Native & Mobile", "Micro Frontends", "Technical Product Ownership"].map((t) => (
+              {["Full Stack", "Staff / Lead Frontend", "React Native & Mobile", "Micro Frontends", "Product Strategy & Ownership"].map((t) => (
                 <li key={t} className="rounded-full border border-line/15 px-3 py-1 text-[12.5px] text-ink">
                   {t}
                 </li>

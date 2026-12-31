@@ -36,14 +36,16 @@ const pillars = [
     body: "Micro Frontend platforms that several teams build and deploy independently, with shared libraries, integration contracts and agreed standards.",
     proof: [
       { label: "Entopia · Micro Frontends", id: "entopia" },
+      { label: "Lamma · deterministic engine", id: "lamma" },
       { label: "Ooredoo · TypeScript migration", id: "ooredoo" },
     ],
   },
   {
     n: "05",
-    title: "Product Ownership & Freelance Delivery",
-    body: "Discovery, scope, user stories and acceptance criteria through to release, for a production AI platform and for clients from first conversation to launch.",
+    title: "Product Strategy & Founder Ownership",
+    body: "Problem discovery, strategy, scope and acceptance criteria through to release: as co-founder and CPTO of Lamma, for a production AI platform, and for freelance clients.",
     proof: [
+      { label: "Lamma", id: "lamma" },
       { label: "Eagle Vision", id: "eaglevision" },
       { label: "Saqya Al-Maa", id: "saqya" },
     ],
@@ -65,7 +67,7 @@ export default function Approach() {
               i < 3 ? "lg:col-span-2" : "lg:col-span-3"
             }`}
           >
-            <span className="font-mono text-xs text-accent">{p.n}</span>
+            <span className="font-mono text-xs text-accent-ink">{p.n}</span>
             <h3 className="mt-8 font-display text-[24px] font-bold leading-tight">{p.title}</h3>
             <p className="mt-3 flex-1 text-[15px] text-muted">{p.body}</p>
             <div className="mt-6 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">

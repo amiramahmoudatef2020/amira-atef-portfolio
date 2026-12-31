@@ -10,7 +10,8 @@
   --line: 17 19 24;
   --accent: 228 52 22;
   --accent-ink: 170 32 6;
-  --signal: 14 140 120;
+  --signal: 10 116 99;
+  --amber: 146 88 0;
   color-scheme: light;
 }
 
@@ -23,6 +24,7 @@
   --accent: 255 98 64;
   --accent-ink: 255 140 112;
   --signal: 64 214 180;
+  --amber: 245 190 80;
   color-scheme: dark;
 }
 

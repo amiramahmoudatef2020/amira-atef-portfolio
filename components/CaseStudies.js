@@ -6,6 +6,8 @@ import { OPEN_CASE } from "./openCase";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 
+const isExternal = (href) => href.startsWith("http");
+
 function Block({ label, children }) {
   return (
     <div>
@@ -96,18 +98,24 @@ function Study({ c }) {
         </div>
       </Block>
 
+      {c.note ? <p className="font-mono text-[11px] text-muted">{c.note}</p> : null}
+
       {c.links.length ? (
         <div className="flex flex-wrap gap-2 border-t border-line/10 pt-6">
           {c.links.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(isExternal(l.href) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="inline-flex items-center gap-1.5 rounded-full border border-line/15 px-4 py-2 text-[13px] text-ink no-underline transition hover:border-accent hover:text-accent"
             >
-              {l.label} <ArrowUpRight width={14} height={14} />
-              <span className="sr-only">(opens in a new tab)</span>
+              {l.label}
+              {isExternal(l.href) ? (
+                <>
+                  <ArrowUpRight width={14} height={14} />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </>
+              ) : null}
             </a>
           ))}
         </div>

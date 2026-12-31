@@ -17,6 +17,7 @@ export default function Footer() {
   };
 
   return (
+    <footer>
     <Reveal id="contact" className="mx-auto max-w-wrap px-5 pb-10 pt-24 sm:px-8">
       <div className="relative overflow-hidden rounded-[32px] bg-[#111318] px-7 py-14 text-[#f6f4ef] dark:border dark:border-white/10 sm:px-12 sm:py-20">
         <span aria-hidden className="absolute -bottom-32 -right-20 h-96 w-96 rounded-full bg-accent/50 blur-3xl" />
@@ -27,13 +28,13 @@ export default function Footer() {
           Have a product that needs every layer built right?
         </h2>
         <p className="relative mt-6 max-w-[540px] text-[17px] text-white/70">
-          I&apos;m open to Senior Full Stack, Staff Frontend and Lead Frontend roles, remote worldwide. A detailed résumé with full employer information is available on request.
+          I&apos;m open to Senior Full Stack, Staff Frontend, Lead Frontend and technical product roles, remote worldwide. A detailed résumé with full employer information is available on request.
         </p>
 
         <div className="relative mt-10 flex flex-wrap gap-3">
           <a
             href={`mailto:${EMAIL}`}
-            className="inline-flex h-12 items-center gap-2 rounded-full bg-accent px-6 text-[15px] font-semibold text-white no-underline transition hover:-translate-y-0.5"
+            className="inline-flex h-12 items-center gap-2 rounded-full bg-accent-ink px-6 text-[15px] font-semibold text-bg no-underline transition hover:-translate-y-0.5"
           >
             <Mail /> Email me
           </a>
@@ -85,5 +86,6 @@ export default function Footer() {
         <span>Built with Next.js, Tailwind CSS &amp; Framer Motion · press ⌘K / Ctrl K</span>
       </div>
     </Reveal>
+    </footer>
   );
 }
