@@ -11,16 +11,16 @@ import SectionHead from "../components/SectionHead";
 import { audiences, challenges, claims, credits, discovery, lamma, responsibilities, risks, shots, validation } from "../data/lamma";
 import { NAME, SITE_URL } from "../data/site";
 
-const title = `Lamma case study: engineering intelligence from evidence | ${NAME}`;
+const title = `Lamma case study: engineering delivery intelligence | ${NAME}`;
 const description =
-  "How I co-founded and built Lamma, an early-stage engineering intelligence platform: product discovery, deterministic engine, architecture, UX, validation and roadmap.";
+  "How I co-founded and built Lamma, an early-stage engineering delivery intelligence venture, and its first product, Evidence Atlas: product discovery, deterministic engine, architecture, UX, validation and roadmap.";
 const url = `${SITE_URL}${lamma.path}`;
 const image = `${SITE_URL}/lamma/og.png`;
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Lamma: engineering intelligence from evidence",
+  headline: "Lamma: engineering delivery intelligence",
   description,
   image,
   mainEntityOfPage: url,
@@ -61,7 +61,7 @@ export default function LammaCaseStudy() {
         <meta key="og:description" property="og:description" content={description} />
         <meta key="og:url" property="og:url" content={url} />
         <meta key="og:image" property="og:image" content={image} />
-        <meta key="og:image:alt" property="og:image:alt" content="Lamma, engineering intelligence platform, with a real screen of the application" />
+        <meta key="og:image:alt" property="og:image:alt" content="Lamma, engineering delivery intelligence, with a real screen of the application" />
         <meta key="twitter:card" name="twitter:card" content="summary_large_image" />
         <meta key="twitter:title" name="twitter:title" content={title} />
         <meta key="twitter:description" name="twitter:description" content={description} />
@@ -88,6 +88,10 @@ export default function LammaCaseStudy() {
             </a>
           </div>
           <dl className="space-y-4 border-t border-line/15 pt-5 text-[15px] leading-relaxed lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+            <div>
+              <dt className="text-[13px] text-muted">First product</dt>
+              <dd>{lamma.product}</dd>
+            </div>
             <div>
               <dt className="text-[13px] text-muted">My role</dt>
               <dd className="font-semibold">{lamma.role}</dd>

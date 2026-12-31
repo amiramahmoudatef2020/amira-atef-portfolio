@@ -4,7 +4,7 @@ import "../styles/globals.css";
 
 const title = `${NAME} | ${HEADLINE.replace(" | ", " · ")}`;
 const description =
-  "Senior Full Stack Engineer with 9+ years of experience and Staff- and Lead-level frontend leadership. Co-Founder & CPTO of Lamma, an early-stage engineering intelligence venture. Case studies in React, Next.js, TypeScript, React Native and Node.js.";
+  "Senior Full Stack Engineer with 9+ years of experience and Staff- and Lead-level frontend leadership. Co-Founder & CPTO of Lamma, an early-stage engineering delivery intelligence venture. Case studies in React, Next.js, TypeScript, React Native and Node.js.";
 
 const personSchema = {
   "@context": "https://schema.org",

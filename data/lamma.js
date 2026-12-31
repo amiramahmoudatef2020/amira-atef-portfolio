@@ -7,19 +7,20 @@ const base = "/lamma";
 
 export const lamma = {
   name: "Lamma",
-  category: "Engineering Intelligence Platform",
+  category: "Engineering Delivery Intelligence",
+  product: "Evidence Atlas, Release Evidence Intelligence",
   role: "Co-Founder & Chief Product and Technology Officer (CPTO)",
   period: "Dec 2026 — Present",
   status: "Early-stage venture with a working, hosted prototype undergoing technical and market validation.",
   path: "/lamma",
   demoMailto: `mailto:${EMAIL}?subject=${encodeURIComponent("Request a private Lamma demo")}`,
   question: "The ticket is closed. Did the fix actually reach production?",
-  lead: "Lamma helps software teams understand whether a reported issue was linked to a fix, merged, published in a release, deployed to a specific environment and independently verified as recovered.",
+  lead: "Evidence Atlas, Lamma’s first product, helps software teams understand whether a reported issue was linked to a fix, merged, published in a release, deployed to a specific environment and independently verified as recovered.",
   principle:
     "It uses explicit evidence. A closed ticket or a merged pull request is never taken as proof of a successful production outcome.",
   synthetic: "Real screens of the working application. The company, Zorvane, and every record in it are invented.",
-  now: "Today: release evidence, one case at a time, on public and synthetic records.",
-  vision: "Long term: engineering memory, readiness and delivery intelligence built on the same evidence. Not built yet.",
+  now: "First product: Evidence Atlas, Release Evidence Intelligence. It checks one case at a time, on public and synthetic records.",
+  vision: "Broader vision: Engineering Readiness, Engineering Memory and Delivery Intelligence, built on the same evidence. Not built yet.",
 };
 
 // The five claims Lamma keeps apart, and what each signal really establishes.
@@ -55,7 +56,7 @@ export const risks = [
 export const responsibilities = [
   { title: "Product", items: ["Product vision and strategy", "Technical roadmap and prioritization", "Customer discovery and paid pilot planning", "Founder alignment on scope and go / no-go gates"] },
   { title: "Technology", items: ["Software architecture and layer boundaries", "Evidence data contracts and engine behavior", "Engineering execution, validation and release readiness", "Deployment strategy with Docker and Railway"] },
-  { title: "Experience", items: ["UX/UI direction of the Evidence Atlas", "How confirmed, unknown, conflicting and denied are shown", "Technical demonstrations on synthetic data"] },
+  { title: "Experience", items: ["UX/UI direction of Evidence Atlas", "How confirmed, unknown, conflicting and denied are shown", "Technical demonstrations on synthetic data"] },
 ];
 
 export const credits = [
@@ -83,7 +84,7 @@ export const mobileShots = [
 export const features = [
   { name: "Case Explorer", text: "Search and filter cases, with five status marks for each one.", shot: "workspace-dark" },
   { name: "Evidence Chain", text: "Link, merge and release in order, each with its own records.", shot: "conflict" },
-  { name: "Evidence Atlas graph", text: "The path from issue to environment, drawn from the engine’s report.", shot: "graph" },
+  { name: "Evidence graph", text: "The path from issue to environment, drawn from the engine’s report.", shot: "graph" },
   { name: "Release verification", text: "Names the version that contains the change, or says it is unknown.", shot: "workspace-dark" },
   { name: "Status by environment", text: "Development, QA, UAT and production are judged separately.", shot: "environments" },
   { name: "Evidence Inspector", text: "Source, quote, event time, availability and limitations of a record.", shot: "conflict" },
