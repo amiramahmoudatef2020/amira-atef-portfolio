@@ -1,9 +1,12 @@
+import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import { RESUME, sections } from "../data/site";
 import { Download, Search } from "./Icons";
 import ThemeToggle from "./ThemeToggle";
 
 export default function Nav({ onOpenPalette }) {
+  // Section links work from the case study page as well.
+  const home = useRouter().pathname === "/" ? "" : "/";
   const [activeId, setActiveId] = useState(null);
   const [scrolled, setScrolled] = useState(false);
   const [mac, setMac] = useState(true);
@@ -41,7 +44,7 @@ export default function Nav({ onOpenPalette }) {
       }`}
     >
       <div className="mx-auto flex h-16 max-w-wrap items-center gap-6 px-5 sm:px-8">
-        <a href="#top" className="mr-auto flex items-center gap-2.5 no-underline" aria-label="Back to top">
+        <a href={home || "#top"} className="mr-auto flex items-center gap-2.5 no-underline" aria-label={home ? "Amira Atef, portfolio home" : "Back to top"}>
           <span className="grid h-9 w-9 place-items-center rounded-lg bg-ink font-display text-sm font-extrabold text-bg">
             AA
           </span>
@@ -52,7 +55,7 @@ export default function Nav({ onOpenPalette }) {
           {sections.map((s) => (
             <li key={s.id}>
               <a
-                href={`#${s.id}`}
+                href={`${home}#${s.id}`}
                 className={`whitespace-nowrap rounded-full px-2 py-1.5 text-sm no-underline transition xl:px-3 ${
                   activeId === s.id ? "bg-ink text-bg" : "text-muted hover:text-ink"
                 }`}
@@ -78,7 +81,7 @@ export default function Nav({ onOpenPalette }) {
           href={RESUME}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden h-9 items-center gap-2 rounded-full bg-accent px-4 text-sm font-semibold text-white no-underline transition hover:-translate-y-0.5 sm:flex"
+          className="hidden h-9 items-center gap-2 rounded-full bg-accent-ink px-4 text-sm font-semibold text-bg no-underline transition hover:-translate-y-0.5 sm:flex"
         >
           <Download width={15} height={15} /> Résumé
         </a>

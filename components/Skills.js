@@ -24,7 +24,7 @@ export default function Skills() {
             style={{ marginLeft: reduce ? 0 : undefined }}
           >
             <div className="flex items-baseline gap-3 md:block">
-              <span className="font-mono text-[11px] text-accent">{l.code}</span>
+              <span className="font-mono text-[11px] text-accent-ink">{l.code}</span>
               <h3 className="font-display text-[22px] font-bold md:mt-1">{l.title}</h3>
               <p className="text-[13px] text-muted md:mt-1">{l.note}</p>
             </div>

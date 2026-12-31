@@ -20,6 +20,7 @@ module.exports = {
           ink: v("accent-ink"),
         },
         signal: v("signal"),
+        amber: v("amber"),
       },
       fontFamily: {
         display: ['"Bricolage Grotesque"', "system-ui", "sans-serif"],

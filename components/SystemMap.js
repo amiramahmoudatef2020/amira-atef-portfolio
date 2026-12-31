@@ -7,11 +7,12 @@ import { openCase } from "./openCase";
 const LAYERS = ["Product ownership", "Team leadership", "Architecture", "Mobile apps", "Web apps", "APIs & real-time"];
 
 const MAP = {
+  lamma: { short: "Lamma", layers: ["Product ownership", "Architecture", "Web apps", "APIs & real-time"] },
+  commerce: { short: "E-commerce", layers: ["Architecture", "Web apps", "APIs & real-time"] },
   eaglevision: { short: "Eagle Vision", layers: ["Product ownership", "Team leadership", "Architecture", "Web apps", "APIs & real-time"] },
   studyinsaudi: { short: "Study in Saudi", layers: ["Team leadership", "Architecture", "Mobile apps", "Web apps"] },
   entopia: { short: "Entopia", layers: ["Team leadership", "Architecture", "Web apps"] },
   viulive: { short: "ViuLive", layers: ["Team leadership", "Architecture", "Mobile apps", "Web apps", "APIs & real-time"] },
-  commerce: { short: "E-commerce", layers: ["Architecture", "Web apps", "APIs & real-time"] },
   mobililusso: { short: "Mobili Lusso", layers: ["Product ownership", "Web apps", "APIs & real-time"] },
 };
 
@@ -68,7 +69,7 @@ export default function SystemMap() {
               const on = lit.includes(layer);
               return (
                 <li key={layer} className="grid grid-cols-[132px_1fr] items-center gap-3 sm:grid-cols-[150px_1fr]">
-                  <span className={`font-mono text-[11.5px] transition-colors ${on ? "text-white" : "text-white/30"}`}>
+                  <span className={`font-mono text-[11.5px] transition-colors ${on ? "text-white" : "text-white/55"}`}>
                     {layer}
                   </span>
                   <span className="relative h-2 overflow-hidden rounded-full bg-white/[0.06]">

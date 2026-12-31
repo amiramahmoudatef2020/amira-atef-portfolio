@@ -1,8 +1,9 @@
 // Every statement here comes from the Engineering résumé, the Technical Product Owner
-// résumé, or the original portfolio text. The current employer is anonymized on purpose:
+// résumé, the original portfolio text, or data/lamma.js and data/featuredCase.js. The current employer is anonymized on purpose:
 // no company name, link, vendor names or internal implementation details.
 
 export const pillars = [
+  { id: "founder", label: "Founder" },
   { id: "fullstack", label: "Full Stack" },
   { id: "lead", label: "Staff / Lead Frontend" },
   { id: "mobile", label: "Web & Mobile" },
@@ -11,6 +12,38 @@ export const pillars = [
 ];
 
 export const caseStudies = [
+  {
+    id: "lamma",
+    name: "Lamma",
+    client: "Engineering Intelligence Platform · independent venture",
+    role: "Co-Founder & Chief Product and Technology Officer (CPTO)",
+    period: "Dec 2026 — Present",
+    pillars: ["founder", "product", "architecture", "fullstack"],
+    note: "Private prototype. Demos on request.",
+    context:
+      "An early-stage venture with a working, hosted prototype undergoing technical and market validation. It shows whether a reported issue was linked to a fix, merged, released, deployed to a specific environment and verified as recovered, using explicit evidence.",
+    responsibilities: [
+      "Own product vision, technical roadmap, architecture and release readiness as CPTO.",
+      "Define the evidence data contract and how the engine must behave when records are missing, denied or in conflict.",
+      "Direct the UX/UI of the Evidence Atlas and lead AI-assisted implementation, testing and deployment.",
+      "Plan customer discovery and a paid pilot with my co-founder.",
+    ],
+    architecture: ["Evidence sources", "Data model & validation", "Deterministic engine", "Application services · FastAPI", "React interface"],
+    decisions: [
+      "Keep every rule in one deterministic engine, so the API and the interface can never disagree with it.",
+      "Judge release, deployment and recovery separately, and by environment.",
+      "Use the date a record became available, so a past decision is judged on what could be known then.",
+    ],
+    delivered: [
+      "Evidence chain and graph",
+      "Status by environment",
+      "Project Time Machine and date comparison",
+      "Evidence Inspector",
+      "Private hosted demo on synthetic data",
+    ],
+    tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Python", "FastAPI", "SQLite", "Docker", "Railway"],
+    links: [{ label: "Read the full Lamma case study", href: "/lamma" }],
+  },
   {
     id: "commerce",
     name: "E-commerce Marketplace Platform",
@@ -40,6 +73,35 @@ export const caseStudies = [
       "Product-creation validation in the seller dashboard",
     ],
     tech: ["Next.js", "React 19", "TypeScript", "Node.js", "Express", "REST APIs", "SSR", "JSON-LD", "Jest"],
+    links: [],
+  },
+  {
+    id: "eaglevision",
+    name: "Eagle Vision",
+    client: "AI-powered video intelligence & monitoring · concurrent role",
+    role: "Senior Technical Product Owner & Engineering Lead",
+    period: "Sep 2025 — Present",
+    pillars: ["product", "architecture"],
+    context:
+      "An AI-powered video intelligence and monitoring platform, deployed and running in production.",
+    responsibilities: [
+      "Combine product ownership with engineering leadership: turn business and operational needs into product workflows, feature scope, implementation priorities and delivery plans.",
+      "Lead cross-functional execution across AI/Computer Vision, backend, frontend and DevOps.",
+      "Coordinate technical decisions, dependencies and integration readiness through production deployment.",
+    ],
+    architecture: ["Cameras / NVR", "AI / Computer Vision detection", "Real-time events · Kafka & WebSockets", "Dashboards & notifications"],
+    decisions: [
+      "Align frontend and backend interfaces, authentication and real-time data flows across teams.",
+      "Work with the team on architecture and release readiness for a production platform.",
+    ],
+    delivered: [
+      "Camera and NVR integrations",
+      "Real-time detection events",
+      "Monitoring dashboards",
+      "Analytics and reporting",
+      "Notification workflows",
+    ],
+    tech: ["Next.js", "React", "TypeScript", "Node.js", "WebSockets", "Kafka", "PostgreSQL", "Docker", "Kong", "JWT"],
     links: [],
   },
   {
@@ -73,33 +135,46 @@ export const caseStudies = [
     links: [],
   },
   {
-    id: "eaglevision",
-    name: "Eagle Vision",
-    client: "AI-powered video intelligence & monitoring · concurrent role",
-    role: "Senior Technical Product Owner & Engineering Lead",
-    period: "Sep 2025 — Present",
-    pillars: ["product", "architecture"],
-    context:
-      "An AI-powered video intelligence and monitoring platform, deployed and running in production.",
+    id: "entopia",
+    name: "Entopia",
+    client: "iiVerse Vision · Germany",
+    role: "Staff Frontend Engineer, Micro Frontend Architecture",
+    period: "May 2024 — Aug 2025",
+    pillars: ["architecture", "lead"],
+    context: "A decentralized blockchain platform for quests, partner engagement and wallet-based rewards, built by several teams.",
     responsibilities: [
-      "Combine product ownership with engineering leadership: turn business and operational needs into product workflows, feature scope, implementation priorities and delivery plans.",
-      "Lead cross-functional execution across AI/Computer Vision, backend, frontend and DevOps.",
-      "Coordinate technical decisions, dependencies and integration readiness through production deployment.",
+      "Owned the frontend and Micro Frontend architecture so multiple teams could build and deploy independent modules.",
+      "Defined architecture standards and coding guidelines adopted across teams.",
+      "Led architecture reviews and technical decision-making sessions; mentored engineers through code reviews and pair programming.",
     ],
-    architecture: ["Cameras / NVR", "AI / Computer Vision detection", "Real-time events · Kafka & WebSockets", "Dashboards & notifications"],
+    architecture: ["Host application", "Independent micro frontends per team", "Shared libraries & UI components", "Integration layers → services & wallets"],
     decisions: [
-      "Align frontend and backend interfaces, authentication and real-time data flows across teams.",
-      "Work with the team on architecture and release readiness for a production platform.",
+      "Define service boundaries, integration contracts and technical roadmaps with architects, backend engineers and Product Managers.",
+      "Put shared libraries and reusable components in one place to remove duplication between teams.",
+      "Improve performance with lazy loading, dynamic imports, bundle and rendering optimization, and state-management refinements.",
     ],
-    delivered: [
-      "Camera and NVR integrations",
-      "Real-time detection events",
-      "Monitoring dashboards",
-      "Analytics and reporting",
-      "Notification workflows",
-    ],
-    tech: ["Next.js", "React", "TypeScript", "Node.js", "WebSockets", "Kafka", "PostgreSQL", "Docker", "Kong", "JWT"],
+    delivered: ["Secure wallet onboarding", "Blockchain transaction flows", "Authentication", "Quests and rewards"],
+    tech: ["React", "Next.js", "TypeScript", "Micro Frontends", "Redux Toolkit", "React Query", "Tailwind CSS", "Clean Architecture", "DDD"],
     links: [],
+  },
+  {
+    id: "growth",
+    name: "AI-Driven Digital Growth",
+    client: "Dental industry · independent freelance case study",
+    role: "AI-Driven Engineering & Digital Growth Lead",
+    period: "Dec 2026",
+    pillars: ["product", "fullstack"],
+    context:
+      "An independent study of how a Cairo dental clinic is found on Google, Maps and AI assistants, with working demonstrations of what could bring in more patients. The clinic did not commission it, and no business results are claimed.",
+    responsibilities: ["Strategy, engineering, AI and automation, from first test to working demonstration."],
+    architecture: ["Public search & site audit", "Competitor comparison", "Demonstration page · English / Arabic", "Enquiry tracking & dashboard"],
+    decisions: [
+      "Measure with public data first, and label single observations as observations.",
+      "Build demonstrations on a separate page instead of claiming improvements to the live website.",
+    ],
+    delivered: ["Local and AI search audit", "English and Arabic demonstration page", "Private enquiry tracking", "Owner dashboard"],
+    tech: ["Technical SEO", "Local search", "AI search visibility", "Arabic RTL", "Dashboards"],
+    links: [{ label: "See the full section", href: "#growth" }],
   },
   {
     id: "mazeed",
@@ -128,29 +203,6 @@ export const caseStudies = [
     ],
     tech: ["Next.js 15", "React 19", "TypeScript", "Stripe API", "GraphQL", "AWS Amplify"],
     links: [{ label: "mazeed.cloud", href: "https://mazeed.cloud" }],
-  },
-  {
-    id: "entopia",
-    name: "Entopia",
-    client: "iiVerse Vision · Germany",
-    role: "Staff Frontend Engineer, Micro Frontend Architecture",
-    period: "May 2024 — Aug 2025",
-    pillars: ["architecture", "lead"],
-    context: "A decentralized blockchain platform for quests, partner engagement and wallet-based rewards, built by several teams.",
-    responsibilities: [
-      "Owned the frontend and Micro Frontend architecture so multiple teams could build and deploy independent modules.",
-      "Defined architecture standards and coding guidelines adopted across teams.",
-      "Led architecture reviews and technical decision-making sessions; mentored engineers through code reviews and pair programming.",
-    ],
-    architecture: ["Host application", "Independent micro frontends per team", "Shared libraries & UI components", "Integration layers → services & wallets"],
-    decisions: [
-      "Define service boundaries, integration contracts and technical roadmaps with architects, backend engineers and Product Managers.",
-      "Put shared libraries and reusable components in one place to remove duplication between teams.",
-      "Improve performance with lazy loading, dynamic imports, bundle and rendering optimization, and state-management refinements.",
-    ],
-    delivered: ["Secure wallet onboarding", "Blockchain transaction flows", "Authentication", "Quests and rewards"],
-    tech: ["React", "Next.js", "TypeScript", "Micro Frontends", "Redux Toolkit", "React Query", "Tailwind CSS", "Clean Architecture", "DDD"],
-    links: [],
   },
   {
     id: "ooredoo",

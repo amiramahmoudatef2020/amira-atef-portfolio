@@ -9,6 +9,7 @@ The personal site of a Senior Full Stack Engineer with Staff- and Lead-level fro
 | Section | What it shows |
 |---|---|
 | Hero | Positioning, focus areas and an interactive "system map" of which product layers were owned on each project |
+| Lamma | Flagship venture summary, linking to the full case study at `/lamma`: problem, discovery, role, product screens, interactive architecture, decisions, validation and roadmap |
 | Approach | Five focus areas, each linking to the case studies that back it |
 | Case studies | Filterable explorer: business context, responsibilities, architecture flow, decisions, delivered features, technologies, public links |
 | Timeline | Career history with concurrent roles marked; each role opens its case study |
@@ -32,6 +33,7 @@ flowchart LR
     cases[caseStudies.js<br/>case studies, more work]
     exp[experience.js<br/>timeline]
     skills[skills.js<br/>stack layers]
+    lamma[lamma.js<br/>Lamma case study]
   end
 
   subgraph UI["components/"]
@@ -45,6 +47,7 @@ flowchart LR
 
   bus((openCase<br/>window event))
 
+  lamma --> fl[FeaturedLamma + /lamma page]
   site --> shell
   cases --> hero & cs
   exp --> tl
@@ -57,7 +60,7 @@ Design choices:
 - **Content is separate from presentation.** Everything a reader sees lives in `data/`; components only render it. Updating a role or a case study never touches JSX.
 - **One small event bridge instead of global state.** The hero, Approach pillars and Timeline open a case study through `components/openCase.js`, which dispatches a window event the case-study explorer listens to. This keeps sections independent without adding a state library.
 - **Theme tokens as CSS variables.** Colours are defined once in `styles/globals.css` as RGB variables and exposed to Tailwind (`rgb(var(--x) / <alpha-value>)`), so light and dark themes share every utility class.
-- **Static output.** The site is a single statically generated page; `/about`, `/projects` and `/contact` redirect to their sections for old links.
+- **Static output.** The home page and the Lamma case study are statically generated; `/about`, `/projects` and `/contact` redirect to their sections for old links.
 
 ## Tech stack
 
@@ -72,8 +75,8 @@ Design choices:
 ```
 components/   UI sections and shared pieces (Nav, CommandPalette, SystemMap, …)
 data/         All site content
-pages/        _app (metadata, JSON-LD), _document (fonts, theme script), index, redirects
-public/       Public résumé PDF
+pages/        _app (metadata, JSON-LD), _document (fonts, theme script), index, lamma, redirects
+public/       Public résumé PDF, case study images
 styles/       Global styles and theme tokens
 ```
 
@@ -103,5 +106,7 @@ The repository is connected to Vercel:
 No environment variables are required.
 
 ## Content and privacy
+
+Lamma screenshots show the real application with invented data only. The hosted demo address, customer data, funding terms and evidence-review results must never be added here.
 
 Some client and employer work is confidential. Those case studies describe responsibilities and architecture without naming the client or exposing proprietary implementation details, and the downloadable résumé is a public version without private contact details.

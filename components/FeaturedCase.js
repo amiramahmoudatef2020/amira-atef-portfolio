@@ -27,7 +27,7 @@ function Points({ label, items }) {
 
 export default function FeaturedCase() {
   return (
-    <Reveal id="featured" className="mx-auto max-w-wrap px-3 pt-16 sm:px-8 sm:pt-24">
+    <Reveal id="growth" className="mx-auto max-w-wrap px-3 sm:px-8">
       <div className="overflow-hidden rounded-3xl bg-[#111318] text-[#f6f4ef] dark:border dark:border-white/10">
         <div className="grid items-center gap-10 p-6 sm:p-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:p-14">
           <div>

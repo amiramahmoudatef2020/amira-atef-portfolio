@@ -6,7 +6,9 @@ import { toggleTheme } from "./ThemeToggle";
 function buildCommands(close, notify) {
   const go = (id) => () => {
     close();
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    const el = window.location.pathname === "/" ? document.getElementById(id) : null;
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+    else window.location.href = `/#${id}`;
   };
   const open = (url) => () => {
     close();
@@ -15,6 +17,8 @@ function buildCommands(close, notify) {
 
   return [
     ...sections.map((s) => ({ group: "Jump to", label: s.label, hint: `#${s.id}`, run: go(s.id) })),
+    { group: "Jump to", label: "Lamma case study", hint: "/lamma", run: () => { close(); window.location.href = "/lamma"; } },
+    { group: "Jump to", label: "AI-Driven Digital Growth", hint: "#growth", run: go("growth") },
     {
       group: "Actions",
       label: "Copy email address",
@@ -125,11 +129,11 @@ export default function CommandPalette({ open, onClose, notify }) {
                       onMouseEnter={() => setActive(i)}
                       onClick={c.run}
                       className={`flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm transition ${
-                        i === active ? "bg-accent text-white" : "text-ink"
+                        i === active ? "bg-accent-ink text-bg" : "text-ink"
                       }`}
                     >
                       <span>{c.label}</span>
-                      <span className={`truncate pl-4 font-mono text-[11px] ${i === active ? "text-white/80" : "text-muted"}`}>
+                      <span className={`truncate pl-4 font-mono text-[11px] ${i === active ? "text-bg" : "text-muted"}`}>
                         {c.hint}
                       </span>
                     </button>

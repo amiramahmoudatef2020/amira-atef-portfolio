@@ -2,6 +2,15 @@
 // Engineering résumé; the current employer is anonymized for the public site.
 export const experience = [
   {
+    company: "Lamma · independent early-stage venture",
+    role: "Co-Founder & Chief Product and Technology Officer (CPTO)",
+    dates: "Dec 2026 — Present",
+    type: "Founder-led · alongside employment",
+    current: true,
+    concurrent: true,
+    caseId: "lamma",
+  },
+  {
     company: "E-commerce marketplace (confidential)",
     role: "Senior Full Stack Engineer",
     dates: "Apr 2026 — Present",

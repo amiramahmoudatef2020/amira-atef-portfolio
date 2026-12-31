@@ -1,6 +1,7 @@
 export const NAME = "Amira Mahmoud Atef";
 export const ROLE = "Senior Full Stack Engineer";
-export const TAGLINE = "Staff & Lead Frontend · Web & Mobile · Architecture · Technical Product Ownership";
+export const HEADLINE = "Senior Full Stack Engineer | Staff & Lead Frontend Engineer";
+export const FOUNDER_ROLE = "Co-Founder & Chief Product and Technology Officer";
 export const LOCATION = "Cairo, Egypt · Open to remote, worldwide";
 export const EMAIL = "amiramahmoudatef@gmail.com";
 export const LINKEDIN = "https://linkedin.com/in/amira-atef-7a90a5156";
@@ -10,7 +11,7 @@ export const RESUME = "/Amira_Atef_Resume.pdf";
 export const SITE_URL = "https://amira-atef-portfolio.vercel.app";
 
 export const sections = [
-  { id: "featured", label: "Featured" },
+  { id: "lamma", label: "Lamma" },
   { id: "approach", label: "Approach" },
   { id: "work", label: "Case studies" },
   { id: "experience", label: "Timeline" },
