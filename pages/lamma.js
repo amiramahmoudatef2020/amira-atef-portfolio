@@ -198,7 +198,7 @@ export default function LammaCaseStudy() {
 
       <Section id="role">
         <SectionHead index="03" eyebrow="My role" title="Product and technology, owned end to end.">
-          As CPTO I decide what Lamma should be, how it is built, and when it is good enough to show someone.
+          I lead product and technology: what Lamma should be, how it is built, and when it is good enough to show someone.
         </SectionHead>
         <div className="grid gap-10 md:grid-cols-3">
           {responsibilities.map((r) => (
@@ -295,7 +295,7 @@ export default function LammaCaseStudy() {
       </Section>
 
       <Section id="roadmap">
-        <SectionHead index="08" eyebrow="Roadmap" title="One phase built. Five that have to earn it.">
+        <SectionHead index="08" eyebrow="Roadmap" title="One phase built. The rest has to earn it.">
           The roadmap uses the same marks as the product. Only Phase 1 exists. The rest is planned or conditional, with no dates promised.
         </SectionHead>
         <Roadmap />

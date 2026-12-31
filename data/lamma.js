@@ -9,7 +9,7 @@ export const lamma = {
   name: "Lamma",
   category: "Engineering Delivery Intelligence",
   product: "Evidence Atlas, Release Evidence Intelligence",
-  role: "Co-Founder & Chief Product and Technology Officer (CPTO)",
+  role: "Co-Founder (proposed title: Chief Product and Technology Officer, CPTO)",
   period: "Dec 2026 — Present",
   status: "Early-stage venture with a working, hosted prototype undergoing technical and market validation.",
   path: "/lamma",
@@ -54,14 +54,14 @@ export const risks = [
 ];
 
 export const responsibilities = [
-  { title: "Product", items: ["Product vision and strategy", "Technical roadmap and prioritization", "Customer discovery and paid pilot planning", "Founder alignment on scope and go / no-go gates"] },
+  { title: "Product", items: ["Product vision and strategy", "Technical roadmap and prioritization", "Customer discovery and paid pilot planning", "Scope and priorities agreed with my co-founder"] },
   { title: "Technology", items: ["Software architecture and layer boundaries", "Evidence data contracts and engine behavior", "Engineering execution, validation and release readiness", "Deployment strategy with Docker and Railway"] },
   { title: "Experience", items: ["UX/UI direction of Evidence Atlas", "How confirmed, unknown, conflicting and denied are shown", "Technical demonstrations on synthetic data"] },
 ];
 
 export const credits = [
   { who: "Me", text: "Product direction, architecture, rulings on how the engine must behave, design direction, acceptance and the decision to merge." },
-  { who: "My co-founder", text: "Independent evidence review, shared founder decisions, planned customer discovery, and the product concept behind the later roadmap phases." },
+  { who: "My co-founder", text: "Shared founder decisions and planned customer discovery." },
   { who: "AI-assisted engineering", text: "Code, tests and documentation were produced with Claude Code, working to the specification, decisions and acceptance gates I own. I don’t claim to have typed every line." },
 ];
 
@@ -129,18 +129,18 @@ export const validation = {
   ],
   limits: [
     "The project team wrote both the data and the expected results.",
-    "The independent evidence review is not finished.",
-    "No customer data, customers, pilots or measured savings yet.",
+    "The evidence has not been independently reviewed.",
+    "No customers, revenue, customer data or measured savings yet.",
+    "No connections to Jira, GitHub or deployment tools. Records are prepared by hand.",
     "Not production-ready. Safari, Firefox and physical phones are untested.",
   ],
 };
 
 // state: confirmed = built, unknown = planned, conditional = only if earlier phases justify it
 export const roadmap = [
-  { n: 1, name: "Release Evidence Intelligence", state: "confirmed", label: "Implemented", gate: "Completion gate on hold until the independent evidence review is finished.", text: "Shows whether a fix reached a named release and environment, and what was known on a past date." },
-  { n: 2, name: "First Paid Pilot", state: "unknown", label: "Planned", gate: "On hold. Needs Phase 1 completion, private evidence import, data handling and a rehearsal.", text: "The same answers on a small set of a team’s own past cases." },
-  { n: 3, name: "Engineering Memory", state: "conditional", label: "Conditional", gate: "Not built. Needs an accepted pilot and a buyer with this problem.", text: "Why a technical decision was made, by whom, with its source." },
-  { n: 4, name: "Engineering Readiness", state: "conditional", label: "Conditional", gate: "Not built. May swap places with Phase 3 if customers need it more.", text: "What is missing from a requirement before work starts." },
-  { n: 5, name: "Delivery Intelligence", state: "conditional", label: "Conditional", gate: "Not built. Needs measured collection effort and approved access to sources.", text: "Release and incident evidence collected through read-only connections." },
-  { n: 6, name: "Engineering AI Workspace", state: "conditional", label: "Conditional", gate: "Not built. Needs stable interfaces, accounts and proven repeat use.", text: "The same traceable evidence inside an engineer’s daily tools, with AI assistance." },
+  { n: 1, name: "Release Evidence Intelligence", state: "confirmed", label: "Implemented", gate: "Working prototype. Tested by the project team, not independently reviewed.", text: "Shows whether a fix reached a named release and environment, and what was known on a past date." },
+  { n: 2, name: "First Paid Pilot", state: "unknown", label: "Planned", gate: "Not started. No customer has signed up.", text: "The same answers on a small set of a team’s own past cases." },
+  { n: 3, name: "Engineering Memory", state: "conditional", label: "Conditional", gate: "An idea, not built. Depends on what customers need.", text: "Why a technical decision was made, by whom, with its source." },
+  { n: 4, name: "Engineering Readiness", state: "conditional", label: "Conditional", gate: "An idea, not built. Depends on what customers need.", text: "What is missing from a requirement before work starts." },
+  { n: 5, name: "Delivery Intelligence", state: "conditional", label: "Conditional", gate: "An idea, not built. Depends on what customers need.", text: "Release and incident evidence collected through read-only connections." },
 ];

@@ -16,14 +16,14 @@ export const caseStudies = [
     id: "lamma",
     name: "Lamma",
     client: "Engineering Delivery Intelligence · independent venture",
-    role: "Co-Founder & Chief Product and Technology Officer (CPTO)",
+    role: "Co-Founder (proposed title: Chief Product and Technology Officer, CPTO)",
     period: "Dec 2026 — Present",
     pillars: ["founder", "product", "architecture", "fullstack"],
     note: "Private prototype. Demos on request.",
     context:
       "An early-stage venture with a working, hosted prototype undergoing technical and market validation. Its first product, Evidence Atlas, shows whether a reported issue was linked to a fix, merged, released, deployed to a specific environment and verified as recovered, using explicit evidence.",
     responsibilities: [
-      "Own product vision, technical roadmap, architecture and release readiness as CPTO.",
+      "Own product vision, technical roadmap, architecture and release readiness.",
       "Define the evidence data contract and how the engine must behave when records are missing, denied or in conflict.",
       "Direct the UX/UI of Evidence Atlas and lead AI-assisted implementation, testing and deployment.",
       "Plan customer discovery and a paid pilot with my co-founder.",

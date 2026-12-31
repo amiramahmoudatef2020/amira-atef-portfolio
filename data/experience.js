@@ -3,7 +3,7 @@
 export const experience = [
   {
     company: "Lamma · independent early-stage venture",
-    role: "Co-Founder & Chief Product and Technology Officer (CPTO)",
+    role: "Co-Founder (proposed title: Chief Product and Technology Officer, CPTO)",
     dates: "Dec 2026 — Present",
     type: "Founder-led · alongside employment",
     current: true,
