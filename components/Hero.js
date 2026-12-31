@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
-import { EMAIL, FOUNDER_ROLE, GITHUB, HEADLINE, LINKEDIN, LOCATION, RESUME } from "../data/site";
+import { EMAIL, FOUNDER_ROLE, GITHUB, HEADLINE, LINKEDIN, LOCATION, PROPOSED_TITLE, RESUME } from "../data/site";
 import { ArrowUpRight, Download, GitHub, LinkedIn } from "./Icons";
 import SystemMap from "./SystemMap";
 
@@ -60,6 +60,7 @@ export default function Hero() {
               <Link href="/lamma" className="text-accent-ink underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
                 Lamma
               </Link>
+              <span className="mt-1 block font-sans text-[15px] font-normal text-muted">{PROPOSED_TITLE}</span>
             </p>
           </Rise>
 

@@ -4,7 +4,7 @@ import StatusMark, { tone } from "./StatusMark";
 // Drawn like Lamma's own evidence graph: a solid line is established, a dashed line is not.
 export default function Roadmap() {
   return (
-    <ol className="grid lg:grid-cols-6">
+    <ol className="grid lg:grid-cols-5">
       {roadmap.map((p, i) => (
         <li key={p.n} className="relative grid grid-cols-[28px_minmax(0,1fr)] gap-x-4 pb-9 last:pb-0 lg:block lg:pb-0 lg:pr-5">
           {i < roadmap.length - 1 ? (

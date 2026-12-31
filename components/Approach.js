@@ -43,7 +43,7 @@ const pillars = [
   {
     n: "05",
     title: "Product Strategy & Founder Ownership",
-    body: "Problem discovery, strategy, scope and acceptance criteria through to release: as co-founder and CPTO of Lamma, for a production AI platform, and for freelance clients.",
+    body: "Problem discovery, strategy, scope and acceptance criteria through to release: as co-founder of Lamma, for a production AI platform, and for freelance clients.",
     proof: [
       { label: "Lamma", id: "lamma" },
       { label: "Eagle Vision", id: "eaglevision" },

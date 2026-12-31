@@ -1,7 +1,9 @@
 export const NAME = "Amira Mahmoud Atef";
 export const ROLE = "Senior Full Stack Engineer";
 export const HEADLINE = "Senior Full Stack Engineer | Staff & Lead Frontend Engineer";
-export const FOUNDER_ROLE = "Co-Founder & Chief Product and Technology Officer";
+// The CPTO title is proposed until both co-founders confirm it.
+export const FOUNDER_ROLE = "Co-Founder";
+export const PROPOSED_TITLE = "Proposed title: Chief Product and Technology Officer (CPTO)";
 export const LOCATION = "Cairo, Egypt · Open to remote, worldwide";
 export const EMAIL = "amiramahmoudatef@gmail.com";
 export const LINKEDIN = "https://linkedin.com/in/amira-atef-7a90a5156";
